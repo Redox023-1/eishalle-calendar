@@ -1051,8 +1051,8 @@ BEGIN:VEVENT
 UID:20261229-1000@eishalle-haunstetten
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Berlin:20261229T100000
-DTEND;TZID=Europe/Berlin:20261229T113000
-SUMMARY:Publikumslauf Eishalle
+DTEND;TZID=Europe/Berlin:20261229T120000
+SUMMARY:Publikumslauf Eishalle (geänderte Zeit)
 LOCATION:Eishalle Haunstetten\, Sportplatzstraße 2\, 86179 Augsburg
 DESCRIPTION:Publikumslauf. Aktuelle Infos und Preise: https://www.augsburg.
  de/freizeit/sport/wintersport/eishalle-haunstetten
