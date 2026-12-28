@@ -1059,6 +1059,17 @@ DESCRIPTION:Publikumslauf. Aktuelle Infos und Preise: https://www.augsburg.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261230-1000@eishalle-haunstetten
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261230T100000
+DTEND;TZID=Europe/Berlin:20261230T120000
+SUMMARY:Publikumslauf Eishalle (geänderte Zeit)
+LOCATION:Eishalle Haunstetten\, Sportplatzstraße 2\, 86179 Augsburg
+DESCRIPTION:Publikumslauf. Aktuelle Infos und Preise: https://www.augsburg.
+ de/freizeit/sport/wintersport/eishalle-haunstetten
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231-1000@eishalle-haunstetten
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Berlin:20261231T100000
